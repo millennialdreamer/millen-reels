@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "millen-reels",
+  "owner": {
+    "name": "millennialdreamer",
+    "url": "https://github.com/millennialdreamer"
+  },
+  "description": "Three agent skills that make a short explainer video together: story structure, the video itself, and music. Each one also works alone.",
+  "plugins": [
+    {
+      "name": "millen-plotreel",
+      "source": { "source": "github", "repo": "millennialdreamer/millen-plotreel" },
+      "description": "Story structure: fits an idea, a script or footage to the closest structure, lays the content into every beat, and checks the narration.",
+      "license": "Apache-2.0",
+      "keywords": ["story-structure", "narration", "video-editing", "agent-skill"]
+    },
+    {
+      "name": "millen-vfreel",
+      "source": { "source": "github", "repo": "millennialdreamer/millen-vfreel" },
+      "description": "Turns a news topic into a sourced vertical explainer video drawn by code. To run it, clone its repository: the skill drives a program that lives there.",
+      "license": "Apache-2.0",
+      "keywords": ["video", "explainer", "news", "remotion", "agent-skill"]
+    },
+    {
+      "name": "millen-tunereel",
+      "source": { "source": "github", "repo": "millennialdreamer/millen-tunereel" },
+      "description": "Music: picks one existing piece of music for a video, lays it under the cut, sets the level and self-checks.",
+      "license": "Apache-2.0",
+      "keywords": ["music", "video-editing", "audio", "agent-skill"]
+    }
+  ]
+}
