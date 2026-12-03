@@ -1,0 +1,95 @@
+name: install
+
+# Installs the three skills on fresh GitHub machines the way the READMEs say, then checks what landed.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * 1"   # weekly: catches a skill repo or an installer changing underneath
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Three languages keep the same shape
+        run: python3 tools/check_docs.py
+      - name: Marketplace lists three plugins that exist
+        run: |
+          python3 - <<'PY'
+          import json, subprocess
+          d = json.load(open(".claude-plugin/marketplace.json"))
+          names = sorted(p["name"] for p in d["plugins"])
+          assert names == ["millen-plotreel", "millen-tunereel", "millen-vfreel"], names
+          for p in d["plugins"]:
+              repo = p["source"]["repo"]
+              subprocess.run(["git", "ls-remote", "--exit-code", f"https://github.com/{repo}", "HEAD"], check=True, capture_output=True)
+              print("ok", repo)
+          PY
+
+  skills-cli:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: npx skills add (the two that install anywhere)
+        run: |
+          npx -y skills add millennialdreamer/millen-plotreel -g -a claude-code -y --copy
+          npx -y skills add millennialdreamer/millen-tunereel -g -a claude-code -y --copy
+      - name: The files the skills need are there
+        run: |
+          set -x
+          P=~/.claude/skills/millen-plotreel; T=~/.claude/skills/millen-tunereel
+          test -f $P/SKILL.md && test -f $P/scripts/fit.py && test -f $P/scripts/narrate.py
+          test -f $T/SKILL.md && test -f $T/tools/bgm.py
+          head -5 $P/SKILL.md; head -5 $T/SKILL.md
+      - name: plotreel runs with only the standard library
+        run: |
+          cd ~/.claude/skills/millen-plotreel
+          python3 scripts/fit.py --help > /dev/null
+          python3 scripts/narrate.py --help > /dev/null
+      - name: tunereel runs after its README's install step
+        run: |
+          cd ~/.claude/skills/millen-tunereel
+          python3 -m pip install -q -r requirements.txt
+          python3 tools/bgm.py --help > /dev/null
+      - name: millen-vfreel finds both where the Skills CLI put them
+        run: |
+          git clone -q --depth 1 https://github.com/millennialdreamer/millen-vfreel vf
+          cd vf
+          python3 -c "from vidfactory import siblings; f = siblings.found(); print(f); assert set(f) == {'plotreel', 'tunereel'}"
+
+  plugin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Claude Code plugin route (/plugin marketplace add, /plugin install)
+        run: |
+          npm install -g @anthropic-ai/claude-code
+          claude plugin marketplace add millennialdreamer/millen-reels
+          claude plugin install millen-plotreel@millen-reels
+          claude plugin install millen-tunereel@millen-reels
+          find ~/.claude/plugins -maxdepth 4 -type d | head -20
+      - name: The installed plugins carry the files the skills need
+        run: |
+          ls ~/.claude/plugins/cache/*/millen-plotreel/*/scripts/fit.py
+          ls ~/.claude/plugins/cache/*/millen-tunereel/*/tools/bgm.py
+      - name: millen-vfreel finds both inside the plugin cache
+        run: |
+          git clone -q --depth 1 https://github.com/millennialdreamer/millen-vfreel vf
+          cd vf
+          python3 -c "from vidfactory import siblings; f = siblings.found(); print(f); assert set(f) == {'plotreel', 'tunereel'}"
