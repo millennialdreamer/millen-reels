@@ -1,0 +1,59 @@
+1
+00:00:00,300 --> 00:00:03,462
+2027: clocks stop following Earth. Why?
+
+2
+00:00:03,682 --> 00:00:06,724
+In October, measurement chiefs scrapped the leap second.
+
+3
+00:00:06,944 --> 00:00:10,501
+Since 1972, clocks have been nudged to match Earth's spin.
+
+4
+00:00:10,721 --> 00:00:12,914
+One extra second, roughly every year and a half.
+
+5
+00:00:13,134 --> 00:00:17,251
+Like an unreset watch, the gap may now grow to an hour.
+
+6
+00:00:17,471 --> 00:00:20,868
+Will noon slide away from the sun? Why allow it?
+
+7
+00:00:21,088 --> 00:00:25,290
+It will, but so slowly the cap should last centuries.
+
+8
+00:00:25,510 --> 00:00:29,870
+Nudges hurt: in 2012, one took Reddit down for 30 to 40 minutes.
+
+9
+00:00:30,090 --> 00:00:32,997
+The next may need removing a second, never done before.
+
+10
+00:00:33,217 --> 00:00:38,371
+Odds: 30 percent by 2035, with critical systems largely unprepared.
+
+11
+00:00:38,591 --> 00:00:41,593
+Preparing could cost about as much as the millennium bug.
+
+12
+00:00:41,813 --> 00:00:48,888
+My guess at who pays: astronomers, correcting for the sun themselves.
+
+13
+00:00:49,108 --> 00:00:52,914
+When a rule stops patching a mismatch, ask who pays for the gap.
+
+14
+00:00:53,134 --> 00:00:57,239
+Come 20 May 2027, clocks stop waiting for the Earth.
+
+15
+00:00:57,459 --> 00:00:59,660
+Would you notice noon arriving a minute late?

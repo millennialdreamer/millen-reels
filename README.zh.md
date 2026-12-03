@@ -7,6 +7,7 @@
 **三个给 AI 助手用的技能，合起来做一条解说短片：一个排故事，一个出片，一个挑配乐。每一个也都能单独用。**
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
+[![Install test](https://github.com/millennialdreamer/millen-reels/actions/workflows/install.yml/badge.svg)](https://github.com/millennialdreamer/millen-reels/actions/workflows/install.yml)
 
 这个仓库里没有程序。它是门面：三个技能各是什么、怎么接在一起、共用哪些约定。
 
@@ -52,6 +53,12 @@ millen-vfreel 里的 `./vf doctor` 会报找到了哪一个。每一个都能用
 
 只装用得上的。只想要配乐的人，装 millen-tunereel 一个就够。
 
+## 能看的例子
+
+<p align="center"><a href="https://millennialdreamer.github.io/millen-reels/"><img src="docs/media/example-leap-second.jpg" alt="例片里的一帧" width="260"></a></p>
+
+2026-12-03，三个都装着，把一个选题（闰秒要停了）从头做到尾（英文，60.2 秒，全自动）。配音是预置音色，音乐是 CC BY 4.0 的，所以片子可以放在这里。带声音看：[例片页面](https://millennialdreamer.github.io/millen-reels/)；这次跑出来的全部文件、检查报了什么、署名，都在 [examples/leap-second](examples/leap-second/README.zh.md)。
+
 ## 真跑过的一次
 
 2026-12-01，三个都装着，把一条新闻选题从头做到尾（中文，60.5 秒，全自动）。
@@ -62,9 +69,9 @@ millen-vfreel 里的 `./vf doctor` 会报找到了哪一个。每一个都能用
 
 ## 老实话
 
-- 那一次用的是商业录音，所以片子没有放在这里。能公开展示的例子（开放许可的音乐、预置音色）还没有做。
-- 那条片还没有人从头到尾听过。自查只找毛病，不代表片子合格。
-- 插件和 Skills CLI 两种装法还没有在干净的机器上试过。
+- 2026-12-01 那一次用的是商业录音，所以那条片没有放在这里。上面的例子用的是开放许可的音乐和预置音色。
+- 两条片都还没有人从头到尾听过。自查只找毛病，不代表片子合格。
+- 插件和 Skills CLI 两种装法，由[自动测试](.github/workflows/install.yml)在全新的 Linux 和 macOS 机器上装：每次改动跑一次，每周再跑一次。它查文件装到了、millen-vfreel 找得到另外两个；不在那里出片。
 - 三个技能都有英文、中文、日文页。
 
 ## 三个共用的约定

@@ -1,0 +1,4 @@
+用的是 "Investigations"，作者 Kevin MacLeod（incompetech.com），取自项目规定的曲库 tune_open/local/pool/，用法是 CC BY 4.0：发布时必须署名「"Investigations" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/」。
+选它是因为这条片是纸面信息图风格的英文解说，要好奇但不慌；这首拨弦加轻打击的「调查」感正好对得上，量下来也轻（体量 8–20、不毛糙、手机上只少 2.1 dB）。从歌的 23.8 秒开始用，让曲子自己的结尾落在片尾，整条铺满，没做别的设计。
+备选两首：Thinking_Music（同样轻、偏「想事情」，步子更快，123 BPM）；Ether_Vox（另一个方向：空、偏宇宙感，更庄重，体量更大）。曲库只有这五首 CC BY 曲子，都谈不上观众一听就认得，所以没有流量向的选项。
+这是试听片：硬伤 0 项没过，最紧的一句口播只比音乐高 10.7 dB（要求 10.5），刚好卡线；第 1 段起点（歌里 23.8 秒）可能切在半句上，要人听一下。没人听过点头之前不要发布。

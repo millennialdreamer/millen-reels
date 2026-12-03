@@ -8,7 +8,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SETS = [("README.md", "README.zh.md", "README.ja.md"),
-        ("CONVENTIONS.md", "docs/zh/CONVENTIONS.zh.md", "docs/ja/CONVENTIONS.ja.md")]
+        ("CONVENTIONS.md", "docs/zh/CONVENTIONS.zh.md", "docs/ja/CONVENTIONS.ja.md"),
+        ("examples/leap-second/README.md", "examples/leap-second/README.zh.md", "examples/leap-second/README.ja.md")]
 
 
 def shape(path: Path) -> tuple:

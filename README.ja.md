@@ -7,6 +7,7 @@
 **短い解説動画を一緒に作る、AI エージェント用の 3 つのスキルです。1 つが物語を組み立て、1 つが動画を作り、1 つが音楽を選びます。どれも単独で使えます。**
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
+[![Install test](https://github.com/millennialdreamer/millen-reels/actions/workflows/install.yml/badge.svg)](https://github.com/millennialdreamer/millen-reels/actions/workflows/install.yml)
 
 このリポジトリにプログラムはありません。入口です。3 つのスキルが何か、どうつながるか、共通の約束は何かを書いています。
 
@@ -52,6 +53,12 @@ millen-vfreel の `./vf doctor` が、どちらを見つけたかを表示しま
 
 必要なものだけ入れてください。音楽だけ欲しい人は millen-tunereel だけで足ります。
 
+## 見られる例
+
+<p align="center"><a href="https://millennialdreamer.github.io/millen-reels/"><img src="docs/media/example-leap-second.jpg" alt="例の動画の一コマ" width="260"></a></p>
+
+2026-12-03、3 つとも入れた状態で、題材を一つ（うるう秒が終わる）最初から最後まで作りました（英語、60.2 秒、全自動）。声はプリセット音声、音楽は CC BY 4.0 なので、動画をここに置けます。音つきで見るには [例のページ](https://millennialdreamer.github.io/millen-reels/)。この回で出たすべてのファイル、チェックの結果、クレジットは [examples/leap-second](examples/leap-second/README.ja.md) にあります。
+
 ## 実際に動かした 1 回
 
 2026-12-01、3 つとも入れた状態で、ニュースの題材を一つ最初から最後まで作りました（中国語、60.5 秒、全自動）。
@@ -62,9 +69,9 @@ millen-vfreel の `./vf doctor` が、どちらを見つけたかを表示しま
 
 ## 正直なメモ
 
-- その回は市販の録音を使ったので、動画はここに置いていません。公開できる例（オープンライセンスの音楽、プリセット音声）はまだ作っていません。
-- その動画を最初から最後まで聞いた人はまだいません。セルフチェックは不具合を見つけるもので、動画を合格にするものではありません。
-- プラグインと Skills CLI での入れ方は、まっさらなマシンではまだ試していません。
+- 2026-12-01 の回は市販の録音を使ったので、その動画はここに置いていません。上の例はオープンライセンスの音楽とプリセット音声を使っています。
+- どちらの動画も、最初から最後まで聞いた人はまだいません。セルフチェックは不具合を見つけるもので、動画を合格にするものではありません。
+- プラグインと Skills CLI での入れ方は、[自動テスト](.github/workflows/install.yml)がまっさらな Linux と macOS のマシンに入れて確かめています。変更のたびと週に 1 回です。ファイルが入ったことと、millen-vfreel が他の 2 つを見つけることを確かめます。そこで動画は作りません。
 - 3つのスキルとも、英語・中国語・日本語のページがあります。
 
 ## 3 つに共通の約束

@@ -1,0 +1,800 @@
+{
+ "slug": "leap-second-ends",
+ "title": "Leap second ends 2027: will noon leave the sun?",
+ "lang": "en",
+ "theme": "paper",
+ "base": "D",
+ "description": "From 20 May 2027 the world's official time (UTC) stops adding leap seconds; the gap to the Earth's spin may grow to one hour. Why the General Conference on Weights and Measures decided that, and who pays for the gap.",
+ "tags": [
+  "leap second",
+  "UTC",
+  "timekeeping",
+  "CGPM",
+  "atomic clock"
+ ],
+ "stop_reason": "A question they want answered: if the world's clocks stop following the Earth, will noon drift away from the sun, and why would anyone allow that?",
+ "structure": "plotreel:X3 情境—冲突—疑问—回答（SCQA）",
+ "hero": "A wall clock standing next to a spinning Earth: nudged into line at the start, left to drift in the middle, back with its 20 May 2027 date at the end",
+ "column": "为什么会这样",
+ "main_claim": "The leap second is being dropped because every one-second patch has a real cost, and the next might have to remove a second for the first time; letting the gap grow to at most an hour is the cheaper trade.",
+ "takeaway": "When a rule stops patching a mismatch, ask who paid for each patch and who will pay for the gap now.",
+ "sources": [
+  {
+   "id": "S1",
+   "url": "https://www.bipm.org/en/cgpm-2026/resolution-5",
+   "title": "CGPM Resolution 5 (2026): On the technical actions needed to ensure the continuity of UTC",
+   "org": "BIPM / General Conference on Weights and Measures (CGPM)",
+   "published": "2026-10-15",
+   "locator": "decides; noting"
+  },
+  {
+   "id": "S2",
+   "url": "https://www.bipm.org/en/cgpm-2026",
+   "title": "28th meeting of the CGPM (2026)",
+   "org": "BIPM",
+   "published": "2026-10",
+   "locator": "intro"
+  },
+  {
+   "id": "S3",
+   "url": "https://www.nist.gov/pml/time-and-frequency-division/leap-seconds-faqs",
+   "title": "Leap Seconds FAQs",
+   "org": "NIST",
+   "locator": "history"
+  },
+  {
+   "id": "S4",
+   "url": "https://engineering.fb.com/2022/07/25/production-engineering/its-time-to-leave-the-leap-second-in-the-past/",
+   "title": "It's time to leave the leap second in the past",
+   "org": "Meta Engineering",
+   "published": "2022-07-25",
+   "locator": "history"
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Continuous UTC (no more leap seconds) becomes effective on 20 May 2027.",
+   "kind": "fact",
+   "status": "verified",
+   "sources": [
+    "S1"
+   ],
+   "excerpt": "decides that continuous UTC will become effective on 20 May 2027"
+  },
+  {
+   "id": "C2",
+   "text": "The CGPM met from 13 to 15 October 2026 at the Palais des Congrès de Versailles and adopted the resolution.",
+   "kind": "fact",
+   "status": "verified",
+   "sources": [
+    "S2",
+    "S1"
+   ],
+   "excerpt": "The General Conference on Weights and Measures (CGPM) met from Tuesday 13 to Thursday 15 October 2026 at the Palais des Congrès de Versailles"
+  },
+  {
+   "id": "C3",
+   "text": "Corrections to UTC started in 1972, with leap seconds about every year and a half on average.",
+   "kind": "fact",
+   "status": "verified",
+   "sources": [
+    "S3"
+   ],
+   "excerpt": "At the time the corrections started in 1972, a necessary correction of ten seconds was made to UTC, and there have been leap seconds about every year and a half (on average)."
+  },
+  {
+   "id": "C4",
+   "text": "The maximum difference |UT1-UTC| will be 3 600 seconds (1 hour).",
+   "kind": "fact",
+   "status": "verified",
+   "sources": [
+    "S1"
+   ],
+   "excerpt": "the maximum value for the difference |UT1-UTC| will be 3 600 seconds (1 hour)"
+  },
+  {
+   "id": "C5",
+   "text": "Analogy: UTC without leap seconds is like a watch you stop resetting; it drifts from the Earth's time.",
+   "kind": "analogy",
+   "status": "unverified",
+   "sources": []
+  },
+  {
+   "id": "C6",
+   "text": "The one-hour limit is set to ensure the long-term continuity of UTC for several centuries.",
+   "kind": "fact",
+   "status": "verified",
+   "sources": [
+    "S1"
+   ],
+   "excerpt": "ensuring the long term continuity for UTC for several centuries"
+  },
+  {
+   "id": "C7",
+   "text": "In 2012 a leap second caused a Reddit outage; the site was inaccessible for 30 to 40 minutes.",
+   "kind": "fact",
+   "status": "verified",
+   "sources": [
+    "S4"
+   ],
+   "excerpt": "Back in 2012, Reddit experienced a massive outage because of a leap second; the site was inaccessible for 30 to 40 minutes."
+  },
+  {
+   "id": "C8",
+   "text": "The probability of a negative leap second is estimated to reach 30 % by 2035; one has never been applied, and critical infrastructures are largely unprepared.",
+   "kind": "fact",
+   "status": "verified",
+   "sources": [
+    "S1"
+   ],
+   "excerpt": "estimated that the probability of a negative leap second will increase rapidly in the near future, reaching a 30 % probability by 2035, a negative leap second has not previously been applied, and it is considered to pose a high risk of causing anomalies and disruption to critical infrastructures that are largely unprepared"
+  },
+  {
+   "id": "C9",
+   "text": "Preparing would require investment estimated to be similar to industries' preparations for the millennium bug.",
+   "kind": "fact",
+   "status": "verified",
+   "sources": [
+    "S1"
+   ],
+   "excerpt": "the preparation would create, for the industries that rely on time synchronization, a need for financial investment, whose amount is estimated to be similar to their preparations for the millennium bug"
+  },
+  {
+   "id": "C10",
+   "text": "Inference: astronomers and others who need the sun's real position will have to apply the UT1-UTC correction themselves.",
+   "kind": "inference",
+   "status": "unverified",
+   "sources": []
+  }
+ ],
+ "assets": [],
+ "cover": {
+  "kind": "number",
+  "kicker": "Leap second",
+  "big": "1 hour",
+  "lines": [
+   "Gap allowed",
+   "Who pays?"
+  ],
+  "bed": "grid"
+ },
+ "format": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
+ "music": {
+  "bpm": 104,
+  "gen": {
+   "caption": "Ticking clock-like pizzicato strings and a soft marimba pulse over warm sustained piano, curious and steady, light and unhurried",
+   "tail": 10
+  },
+  "seed": 0,
+  "bed_db": -16,
+  "duck_db": -4.0,
+  "pause_lift_db": 3,
+  "natural": true,
+  "pace": {
+   "hook": 1.05,
+   "build": 1.0,
+   "drop": 1.0,
+   "breath": 1.0,
+   "payoff": 1.0,
+   "pre_drop": 1.0,
+   "pre_payoff": 1.0
+  },
+  "silence": {
+   "drop": 0.35,
+   "payoff": 0.3,
+   "min_count": 1
+  },
+  "mode": "pick"
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "text": "2027: clocks stop following Earth. Why?",
+   "visual_prompt": "The wall clock beside a spinning Earth, 2027 on the clock face, the two starting to come apart",
+   "claims": [
+    "C1"
+   ],
+   "visual": {
+    "type": "Slam",
+    "tpl": "Slam",
+    "value": "2027",
+    "sub": "Leap second ends",
+    "stamp": "From 20 May",
+    "ask": "新闻",
+    "heat": "cold",
+    "bed": "grid",
+    "band": false,
+    "at": -1.0
+   },
+   "pause_after": 0.22,
+   "cap": "plain",
+   "en": "",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "thud",
+     "pitch": 3
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "text": "In October, measurement chiefs scrapped the leap second.",
+   "visual_prompt": "The Versailles meeting and the resolution title, the words leap second struck through",
+   "claims": [
+    "C2",
+    "C1"
+   ],
+   "visual": {
+    "type": "Sat",
+    "tpl": "Sat",
+    "places": [
+     {
+      "name": "Versailles",
+      "lon": 2.13,
+      "lat": 48.8,
+      "hot": true
+     }
+    ],
+    "pad": 6,
+    "title": "CGPM · 13–15 Oct 2026",
+    "say": "Leap second, scrapped",
+    "sayHl": "scrapped",
+    "sayAt": 1.5,
+    "ask": "新闻",
+    "heat": "cold",
+    "bed": "none",
+    "band": false
+   },
+   "pause_after": 0.22,
+   "cap": "plain",
+   "en": "",
+   "sfx": [
+    {
+     "at": 1.5,
+     "name": "tick",
+     "pitch": 3,
+     "gain_db": -18.0
+    }
+   ]
+  },
+  {
+   "id": "L03",
+   "text": "Since 1972, clocks have been nudged to match Earth's spin.",
+   "visual_prompt": "A timeline starting at 1972, the clock hand nudged to line up with the Earth",
+   "claims": [
+    "C3"
+   ],
+   "visual": {
+    "type": "Steps",
+    "tpl": "Steps",
+    "steps": [
+     {
+      "label": "corrections start",
+      "big": "1972"
+     },
+     {
+      "label": "a second added",
+      "big": "Nudged"
+     },
+     {
+      "label": "to Earth's spin",
+      "big": "Matched"
+     }
+    ],
+    "gap": 1.05,
+    "ask": "经过",
+    "heat": "hot",
+    "bed": "grid",
+    "band": false
+   },
+   "pause_after": 0.22,
+   "cap": "plain",
+   "en": "",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "pitch": 5
+    },
+    {
+     "at": 1.25,
+     "name": "tick",
+     "pitch": 4,
+     "gain_db": -18.0
+    },
+    {
+     "at": 2.3,
+     "name": "tick",
+     "pitch": 7,
+     "gain_db": -20.0
+    }
+   ]
+  },
+  {
+   "id": "L04",
+   "text": "One extra second, roughly every year and a half.",
+   "visual_prompt": "One-second blocks dropping onto the timeline at regular gaps",
+   "claims": [
+    "C3"
+   ],
+   "visual": {
+    "type": "Slam",
+    "tpl": "Slam",
+    "value": "+1",
+    "unit": "s",
+    "sub": "Every ~1.5 years",
+    "stamp": "on average",
+    "ask": "数字",
+    "heat": "hot",
+    "bed": "bars",
+    "band": false,
+    "at": -0.3
+   },
+   "pause_after": 0.22,
+   "cap": "plain",
+   "en": "",
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "tick",
+     "pitch": 2,
+     "gain_db": -18.0
+    },
+    {
+     "at": 1.5,
+     "name": "tick",
+     "pitch": 7,
+     "gain_db": -20.0
+    }
+   ]
+  },
+  {
+   "id": "L05",
+   "text": "Like an unreset watch, the gap may now grow to an hour.",
+   "visual_prompt": "A wristwatch left alone; the gap between clock and Earth stretches to one hour",
+   "claims": [
+    "C4",
+    "C5"
+   ],
+   "visual": {
+    "type": "Icon",
+    "tpl": "Icon",
+    "icon": "Watch",
+    "say": "Gap cap, 1 hour",
+    "sayHl": "1 hour",
+    "sayAt": 0.9,
+    "ask": "数字",
+    "heat": "hot",
+    "bed": "grid",
+    "band": false
+   },
+   "pause_after": 0.22,
+   "cap": "plain",
+   "en": "",
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "tick",
+     "pitch": 3,
+     "gain_db": -18.0
+    },
+    {
+     "at": 2.39,
+     "name": "tick",
+     "pitch": 7,
+     "gain_db": -20.0
+    }
+   ]
+  },
+  {
+   "id": "L06",
+   "text": "Will noon slide away from the sun? Why allow it?",
+   "visual_prompt": "The sun at its noon spot, a question mark between it and the clock",
+   "claims": [],
+   "visual": {
+    "type": "Balance",
+    "tpl": "Balance",
+    "left": "Clock noon",
+    "right": "Sun overhead",
+    "tilt": "none",
+    "say": "Noon drifts?, Why allow it?",
+    "sayHl": "Why",
+    "sayAt": 1.5,
+    "ask": "问题",
+    "heat": "hot",
+    "bed": "people",
+    "band": false
+   },
+   "pause_after": 0.22,
+   "cap": "plain",
+   "en": "",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "rise",
+     "pitch": 6
+    },
+    {
+     "at": 1.5,
+     "name": "tick",
+     "pitch": 4,
+     "gain_db": -18.0
+    }
+   ]
+  },
+  {
+   "id": "L07",
+   "text": "It will, but so slowly the cap should last centuries.",
+   "visual_prompt": "The gap widening like a very slow hourglass, labelled several centuries",
+   "claims": [
+    "C4",
+    "C6"
+   ],
+   "visual": {
+    "type": "Steps",
+    "tpl": "Steps",
+    "steps": [
+     {
+      "label": "noon will drift",
+      "big": "Yes"
+     },
+     {
+      "label": "the gap grows",
+      "big": "Slowly"
+     },
+     {
+      "label": "a 1-hour cap lasts",
+      "big": "Centuries"
+     }
+    ],
+    "gap": 1.2,
+    "ask": "判断",
+    "heat": "hot",
+    "bed": "grid",
+    "band": true
+   },
+   "pause_after": 0.22,
+   "cap": "plain",
+   "en": "",
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "thud",
+     "pitch": 2,
+     "gain_db": -15.0
+    },
+    {
+     "at": 2.6,
+     "name": "tick",
+     "pitch": 7,
+     "gain_db": -20.0
+    }
+   ]
+  },
+  {
+   "id": "L08",
+   "text": "Nudges hurt: in 2012, one took Reddit down for 30 to 40 minutes.",
+   "visual_prompt": "A Reddit error page stamped 2012 and 30–40 minutes",
+   "claims": [
+    "C7"
+   ],
+   "visual": {
+    "type": "Flow",
+    "tpl": "Flow",
+    "say": "Nudges hurt, in 2012",
+    "sayHl": "2012",
+    "sayAt": 0.15,
+    "nodes": [
+     "Leap second",
+     "Reddit down",
+     "30–40 min"
+    ],
+    "at": 0.9,
+    "gap": 1.05,
+    "ask": "证据",
+    "heat": "hot",
+    "bed": "grid",
+    "band": false
+   },
+   "pause_after": 0.22,
+   "cap": "plain",
+   "en": "",
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "tick",
+     "pitch": 3,
+     "gain_db": -18.0
+    },
+    {
+     "at": 2.53,
+     "name": "tick",
+     "pitch": 7,
+     "gain_db": -20.0
+    }
+   ]
+  },
+  {
+   "id": "L09",
+   "text": "The next may need removing a second, never done before.",
+   "visual_prompt": "A minus-one-second block that has never been used",
+   "claims": [
+    "C8"
+   ],
+   "visual": {
+    "type": "Icon",
+    "tpl": "Icon",
+    "icon": "MinusCircle",
+    "say": "−1 s, never done",
+    "sayHl": "never done",
+    "sayAt": 1.0,
+    "ask": "证据",
+    "heat": "hot",
+    "bed": "grid",
+    "band": false
+   },
+   "pause_after": 0.22,
+   "cap": "plain",
+   "en": "",
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "tick",
+     "pitch": 4,
+     "gain_db": -18.0
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "text": "Odds: 30 percent by 2035, with critical systems largely unprepared.",
+   "visual_prompt": "30% by 2035 next to grid and network icons marked unprepared",
+   "claims": [
+    "C8"
+   ],
+   "visual": {
+    "type": "Share",
+    "tpl": "Share",
+    "title": "Odds of a −1 s",
+    "parts": [
+     {
+      "label": "−1 s by 2035",
+      "value": 30
+     },
+     {
+      "label": "no −1 s by 2035",
+      "value": 70
+     }
+    ],
+    "hi": 0,
+    "say": "Critical systems, largely unprepared",
+    "sayHl": "unprepared",
+    "sayAt": 3.2,
+    "ask": "数字",
+    "heat": "hot",
+    "bed": "none",
+    "band": false
+   },
+   "pause_after": 0.22,
+   "cap": "plain",
+   "en": "",
+   "sfx": [
+    {
+     "at": 3.2,
+     "name": "tick",
+     "pitch": 2,
+     "gain_db": -18.0
+    }
+   ]
+  },
+  {
+   "id": "L11",
+   "text": "Preparing could cost about as much as the millennium bug.",
+   "visual_prompt": "A bill the size of the Y2K preparations",
+   "claims": [
+    "C9"
+   ],
+   "visual": {
+    "type": "Balance",
+    "tpl": "Balance",
+    "left": "Y2K prep",
+    "right": "−1 s prep",
+    "tilt": "none",
+    "say": "A Y2K-sized bill",
+    "sayHl": "Y2K",
+    "ask": "对比",
+    "heat": "hot",
+    "bed": "bars",
+    "band": true
+   },
+   "pause_after": 0.22,
+   "cap": "plain",
+   "en": "",
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "thud",
+     "pitch": 2,
+     "gain_db": -15.0
+    },
+    {
+     "at": 1.74,
+     "name": "tick",
+     "pitch": 7,
+     "gain_db": -20.0
+    }
+   ]
+  },
+  {
+   "id": "L12",
+   "text": "My guess at who pays: astronomers, correcting for the sun themselves.",
+   "visual_prompt": "A telescope pointed at the sun with a hand-written correction note; marked as our inference",
+   "claims": [
+    "C10"
+   ],
+   "visual": {
+    "type": "Flow",
+    "tpl": "Flow",
+    "title": "Our guess",
+    "nodes": [
+     "Clocks drift",
+     "Sun is off",
+     "Astronomers",
+     "Fix it themselves"
+    ],
+    "gap": 1.1,
+    "say": "The bill moves",
+    "sayHl": "moves",
+    "sayAt": 5.0,
+    "ask": "判断",
+    "heat": "hot",
+    "bed": "grid",
+    "band": false
+   },
+   "pause_after": 0.22,
+   "cap": "plain",
+   "en": "",
+   "sfx": [
+    {
+     "at": 5.0,
+     "name": "tick",
+     "pitch": 4,
+     "gain_db": -18.0
+    }
+   ]
+  },
+  {
+   "id": "L13",
+   "text": "When a rule stops patching a mismatch, ask who pays for the gap.",
+   "visual_prompt": "The clock and the Earth drifting apart, a price tag hanging in the gap",
+   "claims": [],
+   "visual": {
+    "type": "BigWord",
+    "tpl": "BigWord",
+    "word": "Who pays?",
+    "sub": "for the gap",
+    "ask": "判断",
+    "heat": "hot",
+    "bed": "bars",
+    "band": true
+   },
+   "pause_after": 0.22,
+   "cap": "plain",
+   "en": "",
+   "sfx": [
+    {
+     "at": 0.12,
+     "name": "thud",
+     "pitch": 2,
+     "gain_db": -15.0
+    },
+    {
+     "at": 2.21,
+     "name": "tick",
+     "pitch": 7,
+     "gain_db": -20.0
+    }
+   ]
+  },
+  {
+   "id": "L14",
+   "text": "Come 20 May 2027, clocks stop waiting for the Earth.",
+   "visual_prompt": "The opening clock again, dated 20 May 2027, the Earth turning on its own",
+   "claims": [
+    "C1"
+   ],
+   "visual": {
+    "type": "Icon",
+    "tpl": "Icon",
+    "icon": "Clock",
+    "say": "20 May 2027",
+    "sayHl": "2027",
+    "sub": "continuous UTC begins",
+    "ask": "新闻",
+    "heat": "cold",
+    "bed": "grid",
+    "band": false
+   },
+   "pause_after": 0.22,
+   "cap": "plain",
+   "en": "",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "pitch": 2
+    },
+    {
+     "at": 1.23,
+     "name": "tick",
+     "pitch": 3,
+     "gain_db": -18.0
+    },
+    {
+     "at": 2.38,
+     "name": "tick",
+     "pitch": 7,
+     "gain_db": -20.0
+    }
+   ]
+  },
+  {
+   "id": "L15",
+   "text": "Would you notice noon arriving a minute late?",
+   "visual_prompt": "A clock reading 12:01 under a midday sun",
+   "claims": [],
+   "visual": {
+    "type": "Slam",
+    "tpl": "Slam",
+    "value": "12:01",
+    "sub": "Noon, a minute late",
+    "stamp": "Would you notice?",
+    "ask": "问题",
+    "heat": "cold",
+    "bed": "people",
+    "band": false,
+    "at": -1.0
+   },
+   "pause_after": 0.22,
+   "cap": "plain",
+   "en": "",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "chord",
+     "pitch": 4
+    },
+    {
+     "at": 0.66,
+     "name": "tick",
+     "pitch": 4,
+     "gain_db": -18.0
+    },
+    {
+     "at": 1.36,
+     "name": "tick",
+     "pitch": 7,
+     "gain_db": -20.0
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "provider": "qwen3",
+  "speaker": "ryan",
+  "instruct": "Speak like a news commentator on a short video: brisk, energetic, clear, with natural rises and falls.",
+  "lang": "en",
+  "onepass": false
+ },
+ "voice_report": {
+  "选的": "",
+  "实际": "预置音色 ryan（英文）",
+  "退回原因": ""
+ }
+}

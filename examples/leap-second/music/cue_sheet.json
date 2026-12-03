@@ -1,0 +1,78 @@
+{
+ "film": "voice.mp4",
+ "film_type": "voiceover",
+ "direction": "fit (契合向): pool is limited to five CC BY 4.0 Kevin MacLeod tracks by the project config, none widely recognised by this audience, so no traffic-direction pick is possible",
+ "song": "Investigations.mp3",
+ "dialogue_windows": [
+  [
+   0.3,
+   3.462
+  ],
+  [
+   3.682,
+   6.724
+  ],
+  [
+   6.944,
+   10.501
+  ],
+  [
+   10.721,
+   12.914
+  ],
+  [
+   13.134,
+   17.251
+  ],
+  [
+   17.471,
+   20.868
+  ],
+  [
+   21.088,
+   25.29
+  ],
+  [
+   25.51,
+   29.87
+  ],
+  [
+   30.09,
+   32.997
+  ],
+  [
+   33.217,
+   38.371
+  ],
+  [
+   38.591,
+   41.593
+  ],
+  [
+   41.813,
+   48.888
+  ],
+  [
+   49.108,
+   52.914
+  ],
+  [
+   53.134,
+   57.239
+  ],
+  [
+   57.459,
+   59.66
+  ]
+ ],
+ "segments": [
+  {
+   "film_start": 0,
+   "film_end": 60.18,
+   "song_start": 23.8,
+   "why": "start inside the lighter B section so the song's own ending (about 84 s) lands on the film's last second; no design, full-length bed under a voiceover that talks start to finish"
+  }
+ ],
+ "film_analysis": "_bgm_analysis_voice/video_analysis.json",
+ "out": "scored.mp4"
+}

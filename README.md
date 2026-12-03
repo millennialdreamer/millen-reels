@@ -7,6 +7,7 @@
 **Three agent skills that make a short explainer video together: one lays out the story, one makes the video, one picks the music. Each of them also works alone.**
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
+[![Install test](https://github.com/millennialdreamer/millen-reels/actions/workflows/install.yml/badge.svg)](https://github.com/millennialdreamer/millen-reels/actions/workflows/install.yml)
 
 This repository holds no program. It is the front door: what the three skills are, how they connect, and the conventions they share.
 
@@ -52,6 +53,12 @@ To add the three to Claude Code's plugin list in one step:
 
 Install only what you need. Someone who only wants music installs millen-tunereel and nothing else.
 
+## An example you can watch
+
+<p align="center"><a href="https://millennialdreamer.github.io/millen-reels/"><img src="docs/media/example-leap-second.jpg" alt="A frame from the example video" width="260"></a></p>
+
+On 2026-12-03 one topic, the end of the leap second, was made from start to finish with all three installed (English, 60.2 seconds, fully automatic). The voice is a preset voice and the music is under CC BY 4.0, so the video can be shown here. Watch it with sound on [the example page](https://millennialdreamer.github.io/millen-reels/); every file of the run, what the checks said and the credits are in [examples/leap-second](examples/leap-second/).
+
 ## One real run
 
 On 2026-12-01 one news topic was made from start to finish with all three installed (Chinese, 60.5 seconds, fully automatic).
@@ -62,9 +69,9 @@ On 2026-12-01 one news topic was made from start to finish with all three instal
 
 ## Honest notes
 
-- That run used a commercial recording, so the video is not published here. An example that can be shown in public (music under an open licence, a preset voice) has not been made yet.
-- No person has listened to that video from start to finish. The self-checks find faults; they do not approve a video.
-- The plugin and Skills CLI routes have not been tried on a clean machine.
+- The 2026-12-01 run used a commercial recording, so that video is not published here. The example above uses open-licence music and a preset voice.
+- No person has listened to either video from start to finish. The self-checks find faults; they do not approve a video.
+- The plugin and Skills CLI routes are installed on fresh Linux and macOS machines by [an automatic test](.github/workflows/install.yml) on every change and once a week. It checks that the files land and that millen-vfreel finds the other two; it does not make a video there.
 - All three skills have English, Chinese and Japanese pages.
 
 ## Conventions the three share

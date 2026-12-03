@@ -1,0 +1,33 @@
+{
+  "id": "leap-second-ends",
+  "slug": "leap-second-ends",
+  "lang": "en",
+  "深度": "分析",
+  "title": "Clocks will stop following the Earth: the leap second ends on 20 May 2027",
+  "primary_url": "https://www.bipm.org/en/cgpm-2026/resolution-5",
+  "insight": {
+    "一手资料": [
+      {"编号": "S1", "标题": "CGPM Resolution 5 (2026): On the technical actions needed to ensure the continuity of UTC", "URL": "https://www.bipm.org/en/cgpm-2026/resolution-5", "定位": "decides", "原句": "decides that continuous UTC will become effective on 20 May 2027, the maximum value for the difference |UT1-UTC| will be 3 600 seconds (1 hour), ensuring the long term continuity for UTC for several centuries"},
+      {"编号": "S2", "标题": "CGPM Resolution 5 (2026)", "URL": "https://www.bipm.org/en/cgpm-2026/resolution-5", "定位": "noting", "原句": "estimated that the probability of a negative leap second will increase rapidly in the near future, reaching a 30 % probability by 2035, a negative leap second has not previously been applied, and it is considered to pose a high risk of causing anomalies and disruption to critical infrastructures that are largely unprepared"},
+      {"编号": "S3", "标题": "CGPM Resolution 5 (2026)", "URL": "https://www.bipm.org/en/cgpm-2026/resolution-5", "定位": "noting", "原句": "the preparation would create, for the industries that rely on time synchronization, a need for financial investment, whose amount is estimated to be similar to their preparations for the millennium bug"},
+      {"编号": "S4", "标题": "28th meeting of the CGPM (2026)", "URL": "https://www.bipm.org/en/cgpm-2026", "定位": "intro", "原句": "The General Conference on Weights and Measures (CGPM) met from Tuesday 13 to Thursday 15 October 2026 at the Palais des Congrès de Versailles"},
+      {"编号": "S5", "标题": "NIST: Leap Seconds FAQs", "URL": "https://www.nist.gov/pml/time-and-frequency-division/leap-seconds-faqs", "定位": "history", "原句": "At the time the corrections started in 1972, a necessary correction of ten seconds was made to UTC, and there have been leap seconds about every year and a half (on average)."},
+      {"编号": "S6", "标题": "Meta Engineering: It's time to leave the leap second in the past (2022)", "URL": "https://engineering.fb.com/2022/07/25/production-engineering/its-time-to-leave-the-leap-second-in-the-past/", "定位": "history", "原句": "Back in 2012, Reddit experienced a massive outage because of a leap second; the site was inaccessible for 30 to 40 minutes."},
+      {"编号": "S7", "标题": "Agnew, Nature (2024): A global timekeeping problem postponed by global warming", "URL": "https://www.nature.com/articles/s41586-024-07170-0", "定位": "abstract", "原句": "If polar ice melting had not recently accelerated, this problem would occur 3 years earlier: global warming is already affecting global timekeeping."}
+    ],
+    "角度": [
+      {
+        "可用": true,
+        "观众问题": "If clocks stop adding leap seconds, does that mean noon will drift away from the sun, and why did the world decide that was fine?",
+        "钩子": "From 20 May 2027, the world's official time stops listening to the Earth.",
+        "逻辑链": ["Atomic clocks tick perfectly; the Earth's spin does not", "Since 1972 a leap second has been added to keep the two within a second", "Each extra second has broken real systems (Reddit was down for 30 to 40 minutes in 2012)", "Now the Earth is spinning slightly faster, so the next one might have to be removed, which has never been done", "So the CGPM chose to let the gap grow, up to an hour, instead of patching it every few years"],
+        "见解": "Choosing a clock is choosing who adjusts: in 1972 software had to adjust to the Earth; from 2027 people will (barely noticeably) adjust to software.",
+        "最强反方": "Astronomers and anyone who needs the sun's real position lose a free correction and must apply UT1-UTC themselves.",
+        "判错条件": "If the drift needed a one-hour correction within a lifetime, or if systems broke more from the change than from leap seconds.",
+        "判断方法": "When a rule is changed to stop patching a mismatch, ask who used to pay for each patch and who will pay for the gap now.",
+        "机制": "Two clocks that disagree slowly: you either nudge one often (each nudge has a cost) or let them drift and settle up rarely, like rounding pennies.",
+        "带网址的陈述": []
+      }
+    ]
+  }
+}
