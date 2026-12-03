@@ -31,6 +31,7 @@ The topic file is [topic.json](topic.json): one angle, the sources, and the dept
 - The music self-check reported no hard fault. The tightest line of narration sits 10.7 dB above the music; the threshold is 10.5. The video measures -14.0 LUFS.
 - The music self-check flagged one cut for a person to hear: the song enters at its 23.8th second, and no phrase boundary was found there.
 - Self-review ran four rounds and left three items: in line 13 nothing new appears for 3.5 seconds; the first frame shows only "2027" and does not yet say what the news is; the cover uses a dark look while the video uses warm paper.
+- On 2026-12-04 the causes of all three were fixed in millen-vfreel ([69edd81](https://github.com/millennialdreamer/millen-vfreel/commit/69edd81)): the first line now starts settled, the slam word comes in three beats, and the dark cover counts as intended. This video was not made again.
 
 ## Honest notes
 
