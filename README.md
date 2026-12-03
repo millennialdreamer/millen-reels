@@ -65,7 +65,7 @@ On 2026-12-01 one news topic was made from start to finish with all three instal
 - That run used a commercial recording, so the video is not published here. An example that can be shown in public (music under an open licence, a preset voice) has not been made yet.
 - No person has listened to that video from start to finish. The self-checks find faults; they do not approve a video.
 - The plugin and Skills CLI routes have not been tried on a clean machine.
-- millen-plotreel has English and Chinese pages; Japanese is in progress.
+- All three skills have English, Chinese and Japanese pages.
 
 ## Conventions the three share
 

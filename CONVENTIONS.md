@@ -44,7 +44,7 @@ millen-plotreel, millen-vfreel and millen-tunereel are separate repositories. Th
 | Called skill | What is called | What comes back |
 |---|---|---|
 | millen-plotreel | `scripts/fit.py`, `check.py`, `narrate.py`, `blindread.py`, run inside the episode's `plot/` folder | Exit code 0 passed, 1 failed, 2 waiting for an answer; a beat sheet and a narration sheet |
-| millen-tunereel | `tools/bgm.py` with `analyze-video`, `reactions`, `fetch`, `lyrics`, `analyze-track`, `find-repeats`, `lay`, `check`, `preview`, run inside the episode's `music/` folder | A cue sheet, the video with music, and a self-check file that lists hard faults |
+| millen-tunereel | `tools/bgm.py` with `analyze-video`, `reactions`, `fetch`, `lyrics`, `analyze-track`, `find-repeats`, `lay`, `check`, `preview`, run inside the episode's `music/` folder | A cue sheet, the video with music, and a self-check file that lists hard faults (programs read its `machine` block, which does not change with the interface language); a song that may be used only inside a platform comes back as `platform_music.json` instead of being mixed in |
 
 ## Licence
 

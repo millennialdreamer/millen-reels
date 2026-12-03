@@ -44,7 +44,7 @@ millen-plotreel、millen-vfreel、millen-tunereel は別々のリポジトリで
 | 呼ばれるスキル | 呼ぶもの | 返ってくるもの |
 |---|---|---|
 | millen-plotreel | `scripts/fit.py`、`check.py`、`narrate.py`、`blindread.py`。回の `plot/` フォルダの中で実行 | 終了コード 0 は合格、1 は不合格、2 は回答待ち。ビートシートとナレーションシート |
-| millen-tunereel | `tools/bgm.py` の `analyze-video`、`reactions`、`fetch`、`lyrics`、`analyze-track`、`find-repeats`、`lay`、`check`、`preview`。回の `music/` フォルダの中で実行 | キューシート、音楽付きの動画、重大な不具合を列挙したセルフチェックのファイル |
+| millen-tunereel | `tools/bgm.py` の `analyze-video`、`reactions`、`fetch`、`lyrics`、`analyze-track`、`find-repeats`、`lay`、`check`、`preview`。回の `music/` フォルダの中で実行 | キューシート、音楽付きの動画、重大な不具合を列挙したセルフチェックのファイル（プログラムは画面の言語で変わらない `machine` ブロックを読みます）。プラットフォーム内でしか使えない曲は、動画に混ぜずに `platform_music.json` で渡します |
 
 ## ライセンス
 

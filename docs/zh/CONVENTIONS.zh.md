@@ -44,7 +44,7 @@ millen-plotreel、millen-vfreel、millen-tunereel 是三个独立的仓库。它
 | 被调的技能 | 调什么 | 拿回什么 |
 |---|---|---|
 | millen-plotreel | `scripts/fit.py`、`check.py`、`narrate.py`、`blindread.py`，在本集的 `plot/` 目录里跑 | 退出码 0 过、1 没过、2 等回答；一份节拍稿和一份口播句 |
-| millen-tunereel | `tools/bgm.py` 的 `analyze-video`、`reactions`、`fetch`、`lyrics`、`analyze-track`、`find-repeats`、`lay`、`check`、`preview`，在本集的 `music/` 目录里跑 | 一份点歌单、带音乐的片子、一份列出硬伤的自查文件 |
+| millen-tunereel | `tools/bgm.py` 的 `analyze-video`、`reactions`、`fetch`、`lyrics`、`analyze-track`、`find-repeats`、`lay`、`check`、`preview`，在本集的 `music/` 目录里跑 | 一份点歌单、带音乐的片子、一份列出硬伤的自查文件（程序读它的 `machine` 一块，不随界面语言变）；只能在平台站内加的歌，交 `platform_music.json`，不混进片子 |
 
 ## 许可
 
