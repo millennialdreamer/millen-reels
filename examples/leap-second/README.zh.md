@@ -16,6 +16,8 @@
 
 命令在 millen-vfreel 的克隆目录里跑，另外两个装好。想重做一遍，把路径换成本目录的 [topic.json](topic.json)（比如 `../millen-reels/examples/leap-second/topic.json`）。选题文件里是一个角度、几条来源、分析深度（分析）。配音、结构、画面、配乐都是程序自己定的，没有人参与。
 
+配乐的曲库是特意限定的，因为片子要能公开放：跑之前在 millen-tunereel 的 `local/` 里放了一份项目说明（[music/project_public_demo.md](music/project_public_demo.md)），只许用 Kevin MacLeod 在 incompetech.com 上五首 CC BY 4.0 的曲子（Investigations、Ether Vox、Pamgaea、Wallpaper、Thinking Music）。想照样重做，先下这五首，再把这份说明（改成你的文件夹路径）放进 tunereel 的 `local/`。不放的话，tunereel 会自由挑歌，可能挑到不能公开发布的歌。
+
 ## 每个技能做了什么
 
 | 步骤 | 技能 | 做了什么 | 文件 |

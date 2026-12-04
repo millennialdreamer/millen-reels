@@ -16,6 +16,8 @@
 
 コマンドは millen-vfreel のクローンの中で、ほかの 2 つを入れた状態で実行します。作り直すときは、このフォルダの [topic.json](topic.json) のパスに置き換えてください（たとえば `../millen-reels/examples/leap-second/topic.json`）。題材ファイルには切り口が一つ、出典、分析の深さ（分析）が入っています。声、構成、画面、音楽は人を介さずプログラムが決めました。
 
+動画を公開できるように、音楽の候補はわざと絞りました。実行前に millen-tunereel の `local/` にプロジェクトのメモ（[music/project_public_demo.md](music/project_public_demo.md)）を置き、incompetech.com にある Kevin MacLeod の CC BY 4.0 の 5 曲（Investigations、Ether Vox、Pamgaea、Wallpaper、Thinking Music）だけを使うようにしました。同じように作り直すなら、その 5 曲をダウンロードし、このメモ（自分のフォルダのパスに直したもの）を tunereel の `local/` に置いてください。置かなければ tunereel は自由に選び、公開できない曲を選ぶこともあります。
+
 ## 各スキルがしたこと
 
 | 段階 | スキル | したこと | ファイル |

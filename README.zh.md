@@ -81,7 +81,7 @@ cd millen-vfreel && ./setup.sh
 
 - 2026-12-01 那一次用的是商业录音，所以那条片没有放在这里。上面的例子用的是开放许可的音乐和预置音色。
 - 两条片都还没有人从头到尾听过。自查只找毛病，不代表片子合格。
-- 插件和 Skills CLI 两种装法，由[自动测试](.github/workflows/install.yml)在全新的 Linux 和 macOS 机器上装：每次改动跑一次，每周再跑一次。它查文件装到了、millen-vfreel 找得到另外两个；不在那里出片。
+- Skills CLI 装法在全新的 Linux 和 macOS 机器上、插件装法在全新的 Linux 机器上，由[自动测试](.github/workflows/install.yml)装：每次改动跑一次，每周再跑一次。它查文件装到了、millen-vfreel 找得到另外两个；不在那里出片。
 - 三个技能都有英文、中文、日文页。
 
 ## 三个共用的约定
@@ -97,4 +97,4 @@ cd millen-vfreel && ./setup.sh
 
 ## 许可
 
-本仓库和三个技能的代码是 Apache-2.0。millen-plotreel 的结构库和例子、本仓库的例片是 CC BY 4.0。许可管的是这些仓库，不管你用的音乐和图片。
+本仓库和三个技能的代码是 Apache-2.0。millen-plotreel 的结构库和例子、本仓库的例片和封面图是 CC BY 4.0。许可管的是这些仓库，不管你用的音乐和图片。

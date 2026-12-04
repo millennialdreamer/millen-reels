@@ -81,7 +81,7 @@ On 2026-12-01 one news topic was made from start to finish with all three instal
 
 - The 2026-12-01 run used a commercial recording, so that video is not published here. The example above uses open-licence music and a preset voice.
 - No person has listened to either video from start to finish. The self-checks find faults; they do not approve a video.
-- The plugin and Skills CLI routes are installed on fresh Linux and macOS machines by [an automatic test](.github/workflows/install.yml) on every change and once a week. It checks that the files land and that millen-vfreel finds the other two; it does not make a video there.
+- The Skills CLI route is installed on fresh Linux and macOS machines, and the plugin route on fresh Linux, by [an automatic test](.github/workflows/install.yml) on every change and once a week. It checks that the files land and that millen-vfreel finds the other two; it does not make a video there.
 - All three skills have English, Chinese and Japanese pages.
 
 ## Conventions the three share
@@ -97,4 +97,4 @@ English is authoritative, with full Chinese and Japanese copies. Private taste a
 
 ## Licence
 
-Apache-2.0 for this repository and for the code of the three skills. millen-plotreel's structure library and examples, and the example video here, are CC BY 4.0. The licences cover the repositories, not the music or images you use.
+Apache-2.0 for this repository and for the code of the three skills. millen-plotreel's structure library and examples, and the example video and its poster here, are CC BY 4.0. The licences cover the repositories, not the music or images you use.

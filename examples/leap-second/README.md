@@ -16,6 +16,8 @@ Watch it with sound on [the example page](https://millennialdreamer.github.io/mi
 
 The command runs inside a millen-vfreel clone, with the other two installed; to make it again, pass the path of this folder's [topic.json](topic.json) instead (for example `../millen-reels/examples/leap-second/topic.json`). The topic file holds one angle, the sources, and the depth (analysis). The run picked the voice, the structure, the frames and the music without a person.
 
+The music pool was limited on purpose, because the video had to be shareable: a project note in millen-tunereel's `local/` folder ([music/project_public_demo.md](music/project_public_demo.md)) allowed only five CC BY 4.0 tracks by Kevin MacLeod from incompetech.com (Investigations, Ether Vox, Pamgaea, Wallpaper, Thinking Music). To make it again the same way, download those five and put that note, with your folder's path, into tunereel's `local/`. Without it, tunereel chooses freely and may pick a song you cannot publish.
+
 ## What each skill did
 
 | Step | Skill | What happened | File |
