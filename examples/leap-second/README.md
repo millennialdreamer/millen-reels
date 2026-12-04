@@ -44,4 +44,4 @@ The command runs inside a millen-vfreel clone, with the other two installed; to 
 - Music: "Investigations" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
 - Base map: NASA Blue Marble. NASA does not endorse this video.
 - Sources: BIPM (CGPM 2026 Resolution 5 and meeting page), NIST Leap Seconds FAQs, Meta Engineering. Full list in [sources.md](sources.md).
-- The video and the files in this folder, apart from the music and the base map, fall under this repository's licence (Apache-2.0).
+- The video and its poster (`docs/media/example-leap-second.*`) are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); credit "millen-reels". The other files in this folder fall under this repository's licence (Apache-2.0). The music and the base map keep their own terms above.

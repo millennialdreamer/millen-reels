@@ -44,4 +44,4 @@
 - 音楽："Investigations" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
 - 下地の地図：NASA Blue Marble。NASA はこの動画を推奨していません。
 - 出典：BIPM（CGPM 2026 決議 5 と会議ページ）、NIST の Leap Seconds FAQs、Meta Engineering。全部は [sources.md](sources.md) にあります。
-- 動画とこのフォルダのファイルは、音楽と下地の地図を除き、このリポジトリのライセンス（Apache-2.0）に従います。
+- 動画とポスター画像（`docs/media/example-leap-second.*`）は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) で、クレジットは「millen-reels」です。このフォルダのほかのファイルは、このリポジトリのライセンス（Apache-2.0）に従います。音楽と下地の地図は上のそれぞれの条件に従います。

@@ -44,4 +44,4 @@
 - 音乐："Investigations" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
 - 底图：NASA Blue Marble。NASA 没有为这条片背书。
 - 来源：BIPM（CGPM 2026 第 5 号决议和会议页）、NIST 闰秒问答、Meta Engineering。全部见 [sources.md](sources.md)。
-- 片子和本目录里的文件，除了音乐和底图，都按本仓库的许可（Apache-2.0）。
+- 片子和封面图（`docs/media/example-leap-second.*`）按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，署名「millen-reels」。本目录里的其他文件按本仓库的许可（Apache-2.0）。音乐和底图照上面各自的条款。

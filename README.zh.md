@@ -97,4 +97,4 @@ cd millen-vfreel && ./setup.sh
 
 ## 许可
 
-本仓库和三个技能的代码是 Apache-2.0。millen-plotreel 的结构库和例子是 CC BY 4.0。许可管的是这些仓库，不管你用的音乐和图片。
+本仓库和三个技能的代码是 Apache-2.0。millen-plotreel 的结构库和例子、本仓库的例片是 CC BY 4.0。许可管的是这些仓库，不管你用的音乐和图片。

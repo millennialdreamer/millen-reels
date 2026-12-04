@@ -97,4 +97,4 @@ English is authoritative, with full Chinese and Japanese copies. Private taste a
 
 ## Licence
 
-Apache-2.0 for this repository and for the code of the three skills. millen-plotreel's structure library and examples are CC BY 4.0. The licences cover the repositories, not the music or images you use.
+Apache-2.0 for this repository and for the code of the three skills. millen-plotreel's structure library and examples, and the example video here, are CC BY 4.0. The licences cover the repositories, not the music or images you use.
