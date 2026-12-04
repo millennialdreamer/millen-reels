@@ -9,21 +9,21 @@
   "plugins": [
     {
       "name": "millen-plotreel",
-      "source": { "source": "github", "repo": "millennialdreamer/millen-plotreel" },
+      "source": { "source": "url", "url": "https://github.com/millennialdreamer/millen-plotreel.git" },
       "description": "Story structure: fits an idea, a script or footage to the closest structure, lays the content into every beat, and checks the narration.",
       "license": "Apache-2.0",
       "keywords": ["story-structure", "narration", "video-editing", "agent-skill"]
     },
     {
       "name": "millen-vfreel",
-      "source": { "source": "github", "repo": "millennialdreamer/millen-vfreel" },
+      "source": { "source": "url", "url": "https://github.com/millennialdreamer/millen-vfreel.git" },
       "description": "Turns a news topic into a sourced vertical explainer video drawn by code. To run it, clone its repository: the skill drives a program that lives there.",
       "license": "Apache-2.0",
       "keywords": ["video", "explainer", "news", "remotion", "agent-skill"]
     },
     {
       "name": "millen-tunereel",
-      "source": { "source": "github", "repo": "millennialdreamer/millen-tunereel" },
+      "source": { "source": "url", "url": "https://github.com/millennialdreamer/millen-tunereel.git" },
       "description": "Music: picks one existing piece of music for a video, lays it under the cut, sets the level and self-checks.",
       "license": "Apache-2.0",
       "keywords": ["music", "video-editing", "audio", "agent-skill"]

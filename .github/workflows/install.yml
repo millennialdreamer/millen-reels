@@ -23,9 +23,11 @@ jobs:
           names = sorted(p["name"] for p in d["plugins"])
           assert names == ["millen-plotreel", "millen-tunereel", "millen-vfreel"], names
           for p in d["plugins"]:
-              repo = p["source"]["repo"]
-              subprocess.run(["git", "ls-remote", "--exit-code", f"https://github.com/{repo}", "HEAD"], check=True, capture_output=True)
-              print("ok", repo)
+              # https, not the "github" source: that one clones over SSH and fails on machines without a GitHub SSH key
+              assert p["source"]["source"] == "url" and p["source"]["url"].startswith("https://"), p["source"]
+              url = p["source"]["url"]
+              subprocess.run(["git", "ls-remote", "--exit-code", url, "HEAD"], check=True, capture_output=True)
+              print("ok", url)
           PY
 
   skills-cli:
