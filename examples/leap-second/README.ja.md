@@ -14,7 +14,7 @@
 ./vf hot produce --local topics/leap-second.json
 ```
 
-題材ファイルは [topic.json](topic.json) です。切り口が一つ、出典、分析の深さ（分析）。声、構成、画面、音楽は人を介さずプログラムが決めました。
+コマンドは millen-vfreel のクローンの中で、ほかの 2 つを入れた状態で実行します。作り直すときは、このフォルダの [topic.json](topic.json) のパスに置き換えてください（たとえば `../millen-reels/examples/leap-second/topic.json`）。題材ファイルには切り口が一つ、出典、分析の深さ（分析）が入っています。声、構成、画面、音楽は人を介さずプログラムが決めました。
 
 ## 各スキルがしたこと
 

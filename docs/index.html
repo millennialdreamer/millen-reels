@@ -8,6 +8,9 @@
 <meta property="og:title" content="millen-reels">
 <meta property="og:description" content="Three agent skills that make a short explainer video together.">
 <meta property="og:image" content="https://millennialdreamer.github.io/millen-reels/media/cover-en.png">
+<meta property="og:url" content="https://millennialdreamer.github.io/millen-reels/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   :root { --ink: #23262b; --soft: #6b6f76; --paper: #f3f0e8; --line: #d9d4c8; --red: #e0402f; }
   * { box-sizing: border-box; }
@@ -49,10 +52,10 @@
         <li><b>Structure</b>: millen-plotreel ranked three skeletons and used "Situation, Complication, Question, Answer".</li>
         <li><b>Script and frames</b>: millen-vfreel tied every factual line to a quoted sentence from a source and drew every frame with code. The voice is a preset voice.</li>
         <li><b>Music</b>: millen-tunereel picked one track from a pool of five under CC BY 4.0. Its self-check reported no hard fault.</li>
-        <li><b>Left over</b>: self-review ran four rounds and left three items, listed with every file of the run in <a href="https://github.com/millennialdreamer/millen-reels/tree/main/examples/leap-second">examples/leap-second</a>.</li>
+        <li><b>Left over</b>: self-review ran four rounds and left three items. Their causes have since been fixed in millen-vfreel (<a href="https://github.com/millennialdreamer/millen-vfreel/commit/69edd81">69edd81</a>); this video was not made again. The items and every file of the run are in <a href="https://github.com/millennialdreamer/millen-reels/tree/main/examples/leap-second">examples/leap-second</a>.</li>
       </ul>
       <p class="small">No person has listened to it from start to finish; the self-checks find faults, they do not approve a video.</p>
-      <p class="small">Music: "Investigations" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, <a href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</a>. Base map: NASA Blue Marble. Sources: BIPM, NIST, Meta Engineering.</p>
+      <p class="small">Music: "Investigations" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, <a href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</a>. Base map: NASA Blue Marble; NASA does not endorse this video. Sources: BIPM, NIST, Meta Engineering.</p>
     </div>
   </section>
 
@@ -76,9 +79,15 @@
 
   <section style="margin-top:40px">
     <h2>Install</h2>
-    <p>Add the three to Claude Code's plugin list, then install only what you need:</p>
-    <pre>/plugin marketplace add millennialdreamer/millen-reels</pre>
-    <p>millen-vfreel runs inside its own clone: <code>git clone https://github.com/millennialdreamer/millen-vfreel &amp;&amp; cd millen-vfreel &amp;&amp; ./setup.sh</code>. Full details in the <a href="https://github.com/millennialdreamer/millen-reels">millen-reels repository</a>.</p>
+    <p>Add the collection to Claude Code, then install only what you need:</p>
+    <pre>/plugin marketplace add millennialdreamer/millen-reels
+/plugin install millen-plotreel@millen-reels
+/plugin install millen-tunereel@millen-reels</pre>
+    <p>millen-vfreel runs inside its own clone. Clone it and make the bundled example video, with no model and no keys:</p>
+    <pre>git clone https://github.com/millennialdreamer/millen-vfreel
+cd millen-vfreel &amp;&amp; ./setup.sh
+./vf hot produce --local episodes/demo-costco-hundred-dollars/选题.json --no-agent</pre>
+    <p class="small">Full details in the <a href="https://github.com/millennialdreamer/millen-reels">millen-reels repository</a>.</p>
   </section>
 </main>
 </body>

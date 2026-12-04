@@ -9,6 +9,8 @@
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 [![Install test](https://github.com/millennialdreamer/millen-reels/actions/workflows/install.yml/badge.svg)](https://github.com/millennialdreamer/millen-reels/actions/workflows/install.yml)
 
+<p align="center"><a href="https://millennialdreamer.github.io/millen-reels/"><img src="docs/media/example-leap-second.jpg" alt="例片里的一帧" width="260"></a><br><sub>三个一起全自动做出来的 60 秒例片：<a href="https://millennialdreamer.github.io/millen-reels/">带声音看</a></sub></p>
+
 这个仓库里没有程序。它是门面：三个技能各是什么、怎么接在一起、共用哪些约定。
 
 ```mermaid
@@ -45,17 +47,25 @@ millen-vfreel 里的 `./vf doctor` 会报找到了哪一个。每一个都能用
 | millen-plotreel | 当 Claude Code 插件装、用 Skills CLI 装、或克隆。见它的首页 |
 | millen-tunereel | 当 Claude Code 插件装、用 Skills CLI 装、或克隆。见它的首页 |
 
-一步把三个都加进 Claude Code 的插件列表：
+先把合集加进 Claude Code，再只装用得上的。只想要配乐的人，装 millen-tunereel 一个就够：
 
 ```text
 /plugin marketplace add millennialdreamer/millen-reels
+/plugin install millen-plotreel@millen-reels
+/plugin install millen-tunereel@millen-reels
 ```
 
-只装用得上的。只想要配乐的人，装 millen-tunereel 一个就够。
+millen-vfreel 也在合集里，但当插件装只能让智能体提醒你去克隆。克隆下来，先出一条自带的示例片，不用模型、不用钥匙（几分钟，成品在 `dist/`）：
+
+```text
+git clone https://github.com/millennialdreamer/millen-vfreel
+cd millen-vfreel && ./setup.sh
+./vf hot produce --local episodes/demo-costco-hundred-dollars/选题.json --no-agent
+```
+
+同一个技能只走一条路。已经加过某个技能自己的商店（`@millen-plotreel`、`@millen-tunereel`），就别再从合集里重复装。
 
 ## 能看的例子
-
-<p align="center"><a href="https://millennialdreamer.github.io/millen-reels/"><img src="docs/media/example-leap-second.jpg" alt="例片里的一帧" width="260"></a></p>
 
 2026-12-03，三个都装着，把一个选题（闰秒要停了）从头做到尾（英文，60.2 秒，全自动）。配音是预置音色，音乐是 CC BY 4.0 的，所以片子可以放在这里。带声音看：[例片页面](https://millennialdreamer.github.io/millen-reels/)；这次跑出来的全部文件、检查报了什么、署名，都在 [examples/leap-second](examples/leap-second/README.zh.md)。
 

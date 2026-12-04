@@ -9,6 +9,8 @@
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 [![Install test](https://github.com/millennialdreamer/millen-reels/actions/workflows/install.yml/badge.svg)](https://github.com/millennialdreamer/millen-reels/actions/workflows/install.yml)
 
+<p align="center"><a href="https://millennialdreamer.github.io/millen-reels/"><img src="docs/media/example-leap-second.jpg" alt="A frame from the example video" width="260"></a><br><sub>A 60-second example, made fully automatically with all three: <a href="https://millennialdreamer.github.io/millen-reels/">watch it with sound</a></sub></p>
+
 This repository holds no program. It is the front door: what the three skills are, how they connect, and the conventions they share.
 
 ```mermaid
@@ -45,17 +47,25 @@ millen-vfreel is the main line. When it makes a video it looks for the other two
 | millen-plotreel | As a Claude Code plugin, through the Skills CLI, or by cloning. See its README |
 | millen-tunereel | As a Claude Code plugin, through the Skills CLI, or by cloning. See its README |
 
-To add the three to Claude Code's plugin list in one step:
+Add the collection to Claude Code, then install only what you need. Someone who only wants music installs millen-tunereel and nothing else:
 
 ```text
 /plugin marketplace add millennialdreamer/millen-reels
+/plugin install millen-plotreel@millen-reels
+/plugin install millen-tunereel@millen-reels
 ```
 
-Install only what you need. Someone who only wants music installs millen-tunereel and nothing else.
+millen-vfreel is listed in the collection too, but as a plugin it can only tell the agent to clone it. Clone it and make the bundled example video, with no model and no keys (a few minutes; the result lands in `dist/`):
+
+```text
+git clone https://github.com/millennialdreamer/millen-vfreel
+cd millen-vfreel && ./setup.sh
+./vf hot produce --local episodes/demo-costco-hundred-dollars/选题.json --no-agent
+```
+
+Use one route per skill. If you already added a skill's own marketplace (`@millen-plotreel`, `@millen-tunereel`), do not install the same skill again from this one.
 
 ## An example you can watch
-
-<p align="center"><a href="https://millennialdreamer.github.io/millen-reels/"><img src="docs/media/example-leap-second.jpg" alt="A frame from the example video" width="260"></a></p>
 
 On 2026-12-03 one topic, the end of the leap second, was made from start to finish with all three installed (English, 60.2 seconds, fully automatic). The voice is a preset voice and the music is under CC BY 4.0, so the video can be shown here. Watch it with sound on [the example page](https://millennialdreamer.github.io/millen-reels/); every file of the run, what the checks said and the credits are in [examples/leap-second](examples/leap-second/).
 

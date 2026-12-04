@@ -14,7 +14,7 @@
 ./vf hot produce --local topics/leap-second.json
 ```
 
-选题文件是 [topic.json](topic.json)：一个角度、几条来源、分析深度（分析）。配音、结构、画面、配乐都是程序自己定的，没有人参与。
+命令在 millen-vfreel 的克隆目录里跑，另外两个装好。想重做一遍，把路径换成本目录的 [topic.json](topic.json)（比如 `../millen-reels/examples/leap-second/topic.json`）。选题文件里是一个角度、几条来源、分析深度（分析）。配音、结构、画面、配乐都是程序自己定的，没有人参与。
 
 ## 每个技能做了什么
 

@@ -14,7 +14,7 @@ Watch it with sound on [the example page](https://millennialdreamer.github.io/mi
 ./vf hot produce --local topics/leap-second.json
 ```
 
-The topic file is [topic.json](topic.json): one angle, the sources, and the depth (analysis). The run picked the voice, the structure, the frames and the music without a person.
+The command runs inside a millen-vfreel clone, with the other two installed; to make it again, pass the path of this folder's [topic.json](topic.json) instead (for example `../millen-reels/examples/leap-second/topic.json`). The topic file holds one angle, the sources, and the depth (analysis). The run picked the voice, the structure, the frames and the music without a person.
 
 ## What each skill did
 

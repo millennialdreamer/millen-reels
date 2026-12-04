@@ -9,6 +9,8 @@
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 [![Install test](https://github.com/millennialdreamer/millen-reels/actions/workflows/install.yml/badge.svg)](https://github.com/millennialdreamer/millen-reels/actions/workflows/install.yml)
 
+<p align="center"><a href="https://millennialdreamer.github.io/millen-reels/"><img src="docs/media/example-leap-second.jpg" alt="例の動画の一コマ" width="260"></a><br><sub>3 つを使って全自動で作った 60 秒の例：<a href="https://millennialdreamer.github.io/millen-reels/">音つきで見る</a></sub></p>
+
 このリポジトリにプログラムはありません。入口です。3 つのスキルが何か、どうつながるか、共通の約束は何かを書いています。
 
 ```mermaid
@@ -45,17 +47,25 @@ millen-vfreel の `./vf doctor` が、どちらを見つけたかを表示しま
 | millen-plotreel | Claude Code のプラグインとして、Skills CLI で、またはクローンで。README を見てください |
 | millen-tunereel | Claude Code のプラグインとして、Skills CLI で、またはクローンで。README を見てください |
 
-3 つを一度に Claude Code のプラグイン一覧に加えるには：
+コレクションを Claude Code に加えてから、必要なものだけ入れてください。音楽だけ欲しい人は millen-tunereel だけで足ります：
 
 ```text
 /plugin marketplace add millennialdreamer/millen-reels
+/plugin install millen-plotreel@millen-reels
+/plugin install millen-tunereel@millen-reels
 ```
 
-必要なものだけ入れてください。音楽だけ欲しい人は millen-tunereel だけで足ります。
+millen-vfreel もコレクションに載っていますが、プラグインとして入れてもエージェントがクローンを案内するだけです。クローンして、同梱の例の動画を作ってみてください。モデルもキーも要りません（数分。できたものは `dist/` に入ります）：
+
+```text
+git clone https://github.com/millennialdreamer/millen-vfreel
+cd millen-vfreel && ./setup.sh
+./vf hot produce --local episodes/demo-costco-hundred-dollars/选题.json --no-agent
+```
+
+1 つのスキルは 1 つの経路で入れてください。そのスキル自身のマーケットプレイス（`@millen-plotreel`、`@millen-tunereel`）をもう加えているなら、ここから同じスキルを重ねて入れないでください。
 
 ## 見られる例
-
-<p align="center"><a href="https://millennialdreamer.github.io/millen-reels/"><img src="docs/media/example-leap-second.jpg" alt="例の動画の一コマ" width="260"></a></p>
 
 2026-12-03、3 つとも入れた状態で、題材を一つ（うるう秒が終わる）最初から最後まで作りました（英語、60.2 秒、全自動）。声はプリセット音声、音楽は CC BY 4.0 なので、動画をここに置けます。音つきで見るには [例のページ](https://millennialdreamer.github.io/millen-reels/)。この回で出たすべてのファイル、チェックの結果、クレジットは [examples/leap-second](examples/leap-second/README.ja.md) にあります。
 
