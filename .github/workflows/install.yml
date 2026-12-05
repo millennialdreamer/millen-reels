@@ -15,7 +15,7 @@ jobs:
   docs:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Three languages keep the same shape
         run: python3 tools/check_docs.py
       - name: Marketplace lists three plugins that exist
