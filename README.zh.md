@@ -98,3 +98,21 @@ cd millen-vfreel && ./setup.sh
 ## 许可
 
 本仓库和三个技能的代码是 Apache-2.0。millen-plotreel 的结构库和例子、本仓库的例片和封面图是 CC BY 4.0。许可管的是这些仓库，不管你用的音乐和图片。
+
+<!-- more-from-author:start -->
+
+## 觉得有用
+
+给 [millen-reels](https://github.com/millennialdreamer/millen-reels) 点个 ⭐，别人才搜得到它。有问题、想法，或者用它做了什么，欢迎[发个讨论](https://github.com/millennialdreamer/millen-reels/discussions)。
+
+同一作者的其他项目：
+
+- [millen-prism](https://github.com/millennialdreamer/millen-prism): 按收藏率而不是点赞给小红书、B站、抖音内容排序
+- [millen-cheaplane](https://github.com/millennialdreamer/millen-cheaplane): MCP 服务：把杂活交给便宜模型，省下主力模型的额度
+- [millen-plotreel](https://github.com/millennialdreamer/millen-plotreel): 一句想法排成故事结构，逐句写口播
+- [millen-vfreel](https://github.com/millennialdreamer/millen-vfreel): 给一个话题，出一条每句都有出处的竖屏解说片（Remotion）
+- [millen-tunereel](https://github.com/millennialdreamer/millen-tunereel): 给视频挑一首现成的配乐并铺好
+- [millen-mirage](https://github.com/millennialdreamer/millen-mirage): 浏览器自动化被限流时提前知道，别等到封号
+- [millen-projtree](https://github.com/millennialdreamer/millen-projtree): 把团队、目标、项目拆成树，每个节点回答同样几个问题
+
+<!-- more-from-author:end -->

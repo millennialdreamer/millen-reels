@@ -98,3 +98,21 @@ cd millen-vfreel && ./setup.sh
 ## ライセンス
 
 このリポジトリと 3 つのスキルのコードは Apache-2.0 です。millen-plotreel の構成ライブラリと例、そしてここにある例の動画とポスター画像は CC BY 4.0 です。ライセンスの対象はリポジトリで、あなたが使う音楽や画像は対象外です。
+
+<!-- more-from-author:start -->
+
+## 役に立ったら
+
+[millen-reels](https://github.com/millennialdreamer/millen-reels) に ⭐ を付けてもらえると、ほかの人が見つけやすくなります。質問・アイデア・作ったものは [Discussions](https://github.com/millennialdreamer/millen-reels/discussions) へどうぞ。
+
+同じ作者のほかのプロジェクト：
+
+- [millen-prism](https://github.com/millennialdreamer/millen-prism): いいね数ではなく保存率で SNS 投稿を分析（小紅書・ビリビリ・抖音）
+- [millen-cheaplane](https://github.com/millennialdreamer/millen-cheaplane): 雑務を安いモデルに回してメインモデルの枠を節約する MCP サーバー
+- [millen-plotreel](https://github.com/millennialdreamer/millen-plotreel): 一行のアイデアから物語構成とナレーションを作る
+- [millen-vfreel](https://github.com/millennialdreamer/millen-vfreel): 話題を入れると出典付きの縦型解説動画が出る（Remotion）
+- [millen-tunereel](https://github.com/millennialdreamer/millen-tunereel): 既存の曲で動画に BGM を付ける
+- [millen-mirage](https://github.com/millennialdreamer/millen-mirage): ブラウザ自動化が絞られ始めたら BAN の前に気づく
+- [millen-projtree](https://github.com/millennialdreamer/millen-projtree): チーム・目標・プロジェクトを、全ノードが同じ問いに答えるツリーに分解
+
+<!-- more-from-author:end -->
