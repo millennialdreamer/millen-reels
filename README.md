@@ -95,7 +95,11 @@ English is authoritative, with full Chinese and Japanese copies. Private taste a
 - Decide that a song may be used. Rights are the user's responsibility.
 - Use a voice without permission. Narrate only with your own voice, a voice you have permission to use, or a voice an official service provides.
 
-## Licence
+## Contributing
+
+Each skill takes contributions in its own repository: see the CONTRIBUTING.md of [millen-plotreel](https://github.com/millennialdreamer/millen-plotreel/blob/main/CONTRIBUTING.md), [millen-vfreel](https://github.com/millennialdreamer/millen-vfreel/blob/main/CONTRIBUTING.md) and [millen-tunereel](https://github.com/millennialdreamer/millen-tunereel/blob/main/CONTRIBUTING.md). Changes to the shared conventions go to [CONVENTIONS.md](CONVENTIONS.md) here.
+
+## License
 
 Apache-2.0 for this repository and for the code of the three skills. millen-plotreel's structure library and examples, and the example video and its poster here, are CC BY 4.0. The licences cover the repositories, not the music or images you use.
 
