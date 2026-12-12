@@ -95,6 +95,10 @@ cd millen-vfreel && ./setup.sh
 - 曲を使ってよいかを決めること。権利は使う人の責任です。
 - 許可のない声を使うこと。自分の声、使用許可のある声、公式サービスが提供する声だけで読み上げます。
 
+## コントリビュート
+
+貢献はそれぞれのスキルのリポジトリで受け付けています。[millen-plotreel](https://github.com/millennialdreamer/millen-plotreel/blob/main/CONTRIBUTING.md)、[millen-vfreel](https://github.com/millennialdreamer/millen-vfreel/blob/main/CONTRIBUTING.md)、[millen-tunereel](https://github.com/millennialdreamer/millen-tunereel/blob/main/CONTRIBUTING.md) の CONTRIBUTING.md を見てください。共通の約束ごとの変更は、ここの [CONVENTIONS.md](CONVENTIONS.md) へ。
+
 ## ライセンス
 
 このリポジトリと 3 つのスキルのコードは Apache-2.0 です。millen-plotreel の構成ライブラリと例、そしてここにある例の動画とポスター画像は CC BY 4.0 です。ライセンスの対象はリポジトリで、あなたが使う音楽や画像は対象外です。

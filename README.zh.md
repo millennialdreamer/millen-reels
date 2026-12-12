@@ -95,6 +95,10 @@ cd millen-vfreel && ./setup.sh
 - 不替人判断一首歌能不能用。版权由使用的人自己负责。
 - 不用没有授权的声音。只用自己的声音、已获授权的声音，或官方服务提供的声音。
 
+## 参与贡献
+
+三个技能各在自己的仓库收贡献，见 [millen-plotreel](https://github.com/millennialdreamer/millen-plotreel/blob/main/CONTRIBUTING.md)、[millen-vfreel](https://github.com/millennialdreamer/millen-vfreel/blob/main/CONTRIBUTING.md) 和 [millen-tunereel](https://github.com/millennialdreamer/millen-tunereel/blob/main/CONTRIBUTING.md) 的 CONTRIBUTING.md。共用约定的改动提到这里的 [CONVENTIONS.md](CONVENTIONS.md)。
+
 ## 许可
 
 本仓库和三个技能的代码是 Apache-2.0。millen-plotreel 的结构库和例子、本仓库的例片和封面图是 CC BY 4.0。许可管的是这些仓库，不管你用的音乐和图片。
